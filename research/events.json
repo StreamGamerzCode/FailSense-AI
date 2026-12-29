@@ -1,0 +1,387 @@
+[
+  {
+    "name": "InstaNomz",
+    "year": 2014,
+    "status": "Closed",
+    "group": "Student team",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "food",
+      "delivery"
+    ],
+    "event": "The student service halted deliveries after a dispute with Harvard over campus operations.",
+    "test": "Get written approval for the pickup point before taking orders.",
+    "url": "https://www.thecrimson.com/article/2014/4/17/harvard-instanomz-food-delivery-shut-down/"
+  },
+  {
+    "name": "Tapingo",
+    "year": 2018,
+    "status": "Acquired",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "food",
+      "delivery",
+      "payments"
+    ],
+    "event": "Grubhub acquired this campus ordering service, which connected with meal plans and tills.",
+    "test": "Check whether diners can use their existing meal plan.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1594109/000156459020007801/grub-10k_20191231.htm"
+  },
+  {
+    "name": "Good Uncle",
+    "year": 2019,
+    "status": "Acquired",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "food",
+      "delivery"
+    ],
+    "event": "Aramark acquired a service that delivered meals to collection points near colleges.",
+    "test": "Test one shared pickup slot and time the handover.",
+    "url": "https://www.aramark.com/newsroom/news/2019/aramark-acquires-good-uncle"
+  },
+  {
+    "name": "Dotmenu",
+    "year": 2011,
+    "status": "Acquired",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "food",
+      "delivery",
+      "marketplace"
+    ],
+    "event": "Grubhub bought the operator of Campusfood and Allmenus.",
+    "test": "Ask one restaurant to keep its menu and availability up to date for a day.",
+    "url": "https://techcrunch.com/2011/09/20/food-delivery-search-engine-grubhub-raises-50m-buys-campusfood-and-allmenus/"
+  },
+  {
+    "name": "Quickie Delivery",
+    "year": 2024,
+    "status": "Closed",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "delivery",
+      "groceries"
+    ],
+    "event": "The Cal Poly essentials delivery service announced it would cease operations.",
+    "test": "Measure the cost of the least convenient delivery on your route.",
+    "url": "https://mustangnews.net/quickie-delivery-bids-farewell-to-cal-poly/"
+  },
+  {
+    "name": "Bluelearn",
+    "year": 2024,
+    "status": "Closed",
+    "group": "Student team",
+    "country": "India",
+    "topics": [
+      "campus",
+      "students",
+      "education",
+      "social",
+      "jobs",
+      "tutoring"
+    ],
+    "event": "The BITS Pilani founders announced closure and described the difficulty of scaling a student community into a venture-backed business.",
+    "test": "Track how many members return for a second session without a reminder.",
+    "url": "https://yourstory.com/2024/07/edtech-startup-bluelearn-shut-down-operations-return-capital"
+  },
+  {
+    "name": "Frank",
+    "year": 2023,
+    "status": "Closed",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "finance",
+      "credit",
+      "administration"
+    ],
+    "event": "JPMorgan closed its college financial planning website after buying the company in 2021.",
+    "test": "Verify the number of students who complete the workflow with consent.",
+    "url": "https://finance.yahoo.com/news/jpmorgan-shuts-down-financial-planning-154343560.html"
+  },
+  {
+    "name": "Yik Yak (original app)",
+    "year": 2017,
+    "status": "Closed",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "anonymous",
+      "social",
+      "messaging"
+    ],
+    "event": "The original anonymous campus network closed in 2017. A later relaunch was a separate event.",
+    "test": "Rehearse abuse reporting and moderation before opening anonymous posts.",
+    "url": "https://www.insidehighered.com/news/2022/03/07/yik-yak-re-emerges-after-shutdown"
+  },
+  {
+    "name": "Facebook Campus",
+    "year": 2022,
+    "status": "Pilot ended",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "social",
+      "clubs",
+      "events"
+    ],
+    "event": "Facebook ended its college-only social network pilot.",
+    "test": "Test whether a student group will switch from its current chat.",
+    "url": "https://techcrunch.com/2022/03/02/facebook-is-shutting-down-its-college-student-only-social-network-campus/"
+  },
+  {
+    "name": "Rafter",
+    "year": 2016,
+    "status": "Closed",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "books",
+      "study notes",
+      "education",
+      "rental"
+    ],
+    "event": "This provider of course materials announced its shutdown.",
+    "test": "Check costs for one course including returns and unused stock.",
+    "url": "https://www.insidehighered.com/quicktakes/2016/10/10/course-material-provider-rafter-shuts-down"
+  },
+  {
+    "name": "StuDocu",
+    "year": 2021,
+    "status": "Funding",
+    "group": "Campus product",
+    "country": "Netherlands",
+    "topics": [
+      "campus",
+      "education",
+      "students",
+      "study notes",
+      "exam prep"
+    ],
+    "event": "The study materials platform raised a Series B round.",
+    "test": "Ask five classmates to contribute original notes for one module.",
+    "url": "https://partechpartners.com/news/edtech-scale-studocu-raises-50-million-accelerate-global-roll-out"
+  },
+  {
+    "name": "StudyBlue",
+    "year": 2018,
+    "status": "Acquired",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "students",
+      "education",
+      "study notes",
+      "exam prep"
+    ],
+    "event": "Chegg acquired the online learning library.",
+    "test": "Check whether students come back to revise the same set of materials.",
+    "url": "https://s21.q4cdn.com/596622263/files/doc_financials/2018/annual/2018-Annual-Report-%28Final%29.pdf#page=136"
+  },
+  {
+    "name": "Handshake",
+    "year": 2022,
+    "status": "Funding",
+    "group": "Campus product",
+    "country": "USA",
+    "topics": [
+      "campus",
+      "students",
+      "jobs",
+      "social"
+    ],
+    "event": "The early-career recruiting platform announced a funding round.",
+    "test": "Secure one employer interview slot before collecting student profiles.",
+    "url": "https://www.prnewswire.com/news-releases/no-network-required-handshake-raises-200m-to-help-gen-z-launch-careers-301463445.html"
+  },
+  {
+    "name": "LetsIntern",
+    "year": 2015,
+    "status": "Acquired",
+    "group": "Campus product",
+    "country": "India",
+    "topics": [
+      "jobs",
+      "students",
+      "campus",
+      "marketplace"
+    ],
+    "event": "Aspiring Minds acquired this internship platform.",
+    "test": "Ask one recruiter to review three sample applications within a day.",
+    "url": "https://yourstory.com/2015/12/aspiring-minds-acquires-letsintern-com"
+  },
+  {
+    "name": "Your-Space",
+    "year": 2022,
+    "status": "Expansion",
+    "group": "Campus product",
+    "country": "India",
+    "topics": [
+      "housing",
+      "campus",
+      "students"
+    ],
+    "event": "The student housing business reported operations in multiple Indian cities.",
+    "test": "Get one hostel to confirm its real vacancies and complete cost.",
+    "url": "https://yourstory.com/2022/03/making-room-for-growth-student-housing-startup-your-space"
+  },
+  {
+    "name": "Rephrase.ai",
+    "year": 2023,
+    "status": "Acquired",
+    "group": "Student team",
+    "country": "India",
+    "topics": [
+      "AI",
+      "media",
+      "marketing"
+    ],
+    "event": "Adobe acquired this video creation venture listed by IIT Bombay.",
+    "test": "Compare the time to make one approved clip with the current process.",
+    "url": "https://yourstory.com/2023/11/adobe-to-acquire-blore-based-tech-startup-rephrase"
+  },
+  {
+    "name": "PrepLadder",
+    "year": 2020,
+    "status": "Acquired",
+    "group": "General",
+    "country": "India",
+    "topics": [
+      "students",
+      "education",
+      "exam prep",
+      "health"
+    ],
+    "event": "Unacademy acquired this exam preparation platform.",
+    "test": "Test a single exam topic with one batch of learners.",
+    "url": "https://techcrunch.com/2020/07/06/unacademy-prepladder-india/"
+  },
+  {
+    "name": "Doubtnut",
+    "year": 2023,
+    "status": "Acquired",
+    "group": "General",
+    "country": "India",
+    "topics": [
+      "students",
+      "education",
+      "tutoring",
+      "AI",
+      "exam prep"
+    ],
+    "event": "Allen acquired a service that helped learners solve photographed questions.",
+    "test": "Test ten handwritten questions and log corrections needed.",
+    "url": "https://techcrunch.com/2023/12/04/doubtnut-once-offered-a-150m-deal-from-byjus-sells-for-10m/"
+  },
+  {
+    "name": "Tutorspree",
+    "year": 2013,
+    "status": "Closed",
+    "group": "General",
+    "country": "USA",
+    "topics": [
+      "students",
+      "tutoring",
+      "education",
+      "marketplace"
+    ],
+    "event": "The online tutor matching company announced it was closing.",
+    "test": "Try matching learners to a tutor without relying on search traffic.",
+    "url": "https://techcrunch.com/2013/09/08/tutorspree-shut-down/"
+  },
+  {
+    "name": "Dazo",
+    "year": 2015,
+    "status": "Closed",
+    "group": "General",
+    "country": "India",
+    "topics": [
+      "food",
+      "delivery"
+    ],
+    "event": "The Bengaluru meal delivery venture ended operations.",
+    "test": "Price a batch including packaging, refunds and delivery.",
+    "url": "https://inc42.com/flash-feed/dazo-to-shutdown-operations/"
+  },
+  {
+    "name": "Udayy",
+    "year": 2022,
+    "status": "Closed",
+    "group": "General",
+    "country": "India",
+    "topics": [
+      "education",
+      "students",
+      "tutoring"
+    ],
+    "event": "The learning startup stopped operating as children returned to school.",
+    "test": "Ask families about weekly usage once classroom lessons resume.",
+    "url": "https://entrackr.com/2022/06/exclusive-alpha-wave-backed-edtech-startup-udayy-shuts-down/"
+  },
+  {
+    "name": "Koo",
+    "year": 2024,
+    "status": "Closed",
+    "group": "General",
+    "country": "India",
+    "topics": [
+      "social",
+      "messaging",
+      "media"
+    ],
+    "event": "The Indian social platform announced closure after acquisition talks failed.",
+    "test": "Test repeat posting in one language community.",
+    "url": "https://techcrunch.com/2024/07/02/indian-social-network-koo-to-shut-down/"
+  },
+  {
+    "name": "Shuttl",
+    "year": 2021,
+    "status": "Acquired",
+    "group": "General",
+    "country": "India",
+    "topics": [
+      "transport",
+      "vehicles"
+    ],
+    "event": "Chalo acquired the office bus booking platform.",
+    "test": "Count repeat riders in one direction at one departure time.",
+    "url": "https://techcrunch.com/2021/10/26/chalo-acquires-amazon-backed-bus-aggregator-shuttl/"
+  },
+  {
+    "name": "Mathway",
+    "year": 2020,
+    "status": "Acquired",
+    "group": "General",
+    "country": "USA",
+    "topics": [
+      "tutoring",
+      "education",
+      "students"
+    ],
+    "event": "Chegg acquired the maths solver.",
+    "test": "Measure whether a learner can solve a second example independently.",
+    "url": "https://investor.chegg.com/Press-Releases/press-release-details/2020/Chegg-Acquires-Mathway-to-Expand-Its-Math-Offerings-Globally/default.aspx"
+  }
+]
